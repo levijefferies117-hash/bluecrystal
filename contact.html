@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact | Blue Crystal Painting Pty Ltd Canberra</title>
+    <meta name="description" content="Contact Blue Crystal Painting Pty Ltd in Canberra. Call Ali on 0402 414 487 or request a painting quote online." />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" data-header>
+      <a class="brand" href="index.html"><span class="brand-mark">BC</span><span><strong>Blue Crystal</strong><small>Painting Pty Ltd</small></span></a>
+      <button class="nav-toggle" type="button" aria-label="Open navigation" data-nav-toggle><span></span><span></span><span></span></button>
+      <nav class="nav" aria-label="Main navigation" data-nav>
+        <a href="services.html">Services</a>
+        <a href="index.html#proof">Proof</a>
+        <a href="contact.html">Contact</a>
+        <a class="nav-call" href="tel:+61402414487">0402 414 487</a>
+      </nav>
+    </header>
+
+    <main class="page-main">
+      <section class="contact-layout">
+        <div>
+          <p class="eyebrow dark">Contact</p>
+          <h1>Call Ali for a Canberra painting quote.</h1>
+          <p>For the cleanest quote, share the suburb, property type, surface areas, timing and any photos after the first call.</p>
+          <div class="contact-card">
+            <a href="tel:+61402414487">0402 414 487</a>
+            <span>Canberra ACT</span>
+            <span>Open Monday to Sunday, 9:00am to 5:00pm</span>
+            <span>ABN 87 641 150 262</span>
+          </div>
+        </div>
+
+        <form class="quote-form" data-quote-form>
+          <label>Full name <input name="name" autocomplete="name" required /></label>
+          <label>Phone <input name="phone" autocomplete="tel" required /></label>
+          <label>Email <input type="email" name="email" autocomplete="email" /></label>
+          <label>Suburb <input name="suburb" autocomplete="address-level2" /></label>
+          <label>Service type
+            <select name="service">
+              <option>Interior painting</option>
+              <option>Exterior painting</option>
+              <option>Commercial painting</option>
+              <option>Touch-ups or repairs</option>
+              <option>Other painting work</option>
+            </select>
+          </label>
+          <label class="hp-field" aria-hidden="true">Leave this empty <input name="honey" tabindex="-1" autocomplete="off" /></label>
+          <label>What needs painting? <textarea name="message" rows="6" required></textarea></label>
+          <button class="button primary full" type="submit" data-default-text="Send Quote Request">Send Quote Request</button>
+          <p class="form-status" data-form-status></p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer"><p>Blue Crystal Painting Pty Ltd - Canberra</p><a href="tel:+61402414487">0402 414 487</a></footer>
+    <script src="script.js"></script>
+  </body>
+</html>
